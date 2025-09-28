@@ -1,0 +1,47 @@
+:root {
+    /* General colors */
+    --background-color: #121213;
+    --text-color: #fff;
+    --row-spacing: clamp(10px, 2%, 20px);
+    color-scheme: only light; /* Disable forced dark mode */
+}
+
+html {
+    box-sizing: border-box;
+    font-family: "Franklin Gothic", sans-serif;
+    color: var(--text-color);
+}
+
+body {
+    background-color: var(--background-color);
+}
+
+hr {
+    border: 0;
+}
+
+#app-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+#solver-container {}
+
+#answer-container {
+    display: flex;
+    flex-flow: row wrap;
+
+    justify-content: center;
+    align-items: center;
+
+    column-gap: clamp(20px, 5%, 50px);
+    row-gap: var(--row-spacing);
+}
+
+#wordle-link {
+    text-decoration: none;
+}
+#wordle-link:link, #wordle-link:visited {
+    color: #658d4f;
+}

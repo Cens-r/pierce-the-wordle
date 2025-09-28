@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./css/style.css">
+    <title>Wordle Wizard</title>
+</head>
+<body>
+        <div id="app-container">
+            <div>
+                <h1 id="title">WORDLE WIZARD</h1>
+                <p id="description">
+                    Wordle Wizard is a powerful helper tool for word games like <a id="wordle-link" href="https://www.nytimes.com/games/wordle/index.html" target="_blank">Wordle</a>.
+                    Simply enter a word pattern using up to 3 wildcard characters (-), and Wordle Wizard will instantly generate every valid word that matches your pattern.
+                    Whether you’re stuck on a tricky puzzle, double-checking guesses, or just exploring possibilities, Wordle Wizard makes word solving fast and fun.
+                </p>
+            </div>
+            <div id="solver-container">
+                <wordle-input id="solver"></wordle-input>
+            </div>
+            <hr />
+            <div id="answer-container"></div>
+        </div>
+</body>
+<script type="module" src="js/app.js"></script>
+</html>
